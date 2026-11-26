@@ -1,0 +1,38 @@
+# 💻 LeetCode Daily Archive
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  <img src="https://img.shields.io/badge/Repository-LeetCode--Daily-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo"/>
+  <img src="https://img.shields.io/badge/Cadence-Day--to--Day-2EA44F?style=for-the-badge" alt="Daily Cadence"/>
+  <img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+</p>
+
+An ongoing day-to-day log of every LeetCode problem solved, organized chronologically by date alongside links to all problem solutions and notes.
+
+---
+
+## 📅 Daily Progress Log
+
+| Date | Problem | Difficulty | Topic / Pattern | Solution |
+| :--- | :--- | :--- | :--- | :--- |
+| `YYYY-MM-DD` | Problem Title | Easy / Medium / Hard | Arrays / DP / Graphs | [`solution.py`](./YYYY-MM-DD/problem-slug/solution.py) |
+
+---
+
+## 📂 All Solved Questions & Solutions
+
+* **By Date (`YYYY-MM-DD/`):** Each day's folder holds the problems solved on that date so the contribution graph updates steadily with daily practice.
+* **By Problem / Topic:** Browse all solutions in one place, add your time & space complexity notes, and keep clean solution files ready for quick revision.
+
+---
+
+## 📊 GitHub & Activity Overview
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=LuxxyJr&show_icons=true&theme=tokyonight&hide_border=true" alt="LuxxyJr GitHub Stats"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=LuxxyJr&theme=tokyonight&hide_border=true" alt="LuxxyJr GitHub Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuxxyJr&layout=donut&theme=tokyonight&hide_border=true" alt="LuxxyJr Top Languages"/>
+</p>
