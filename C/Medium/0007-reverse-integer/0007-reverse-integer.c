@@ -1,13 +1,25 @@
 #include <limits.h>
 
 int reverse(int x) {
-    int ans = 0;
-    while (x != 0) {
-        int d = x % 10;
-        x /= 10;
-        if (ans > INT_MAX / 10 || (ans == INT_MAX / 10 && d > 7)) return 0;
-        if (ans < INT_MIN / 10 || (ans == INT_MIN / 10 && d < -8)) return 0;
-        ans = ans * 10 + d;
+    unsigned int ux = (x < 0) ? (0u - (unsigned int)x) : (unsigned int)x;
+    if (ux < 10u) return x;
+
+    const unsigned int limit = (x < 0) ? 2147483648u : 2147483647u;
+    const unsigned int max_div = limit / 10u;
+    const unsigned int max_rem = limit % 10u;
+
+    unsigned int rev = ux % 10u;
+    ux /= 10u;
+
+    while (ux >= 10u) {
+        unsigned int d = ux % 10u;
+        ux /= 10u;
+        if (rev > max_div || (rev == max_div && d > max_rem)) return 0;
+        rev = rev * 10u + d;
     }
-    return ans;
+
+    if (rev > max_div || (rev == max_div && ux > max_rem)) return 0;
+    rev = rev * 10u + ux;
+
+    return (x < 0) ? (int)(0u - rev) : (int)rev;
 }
