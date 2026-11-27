@@ -77,6 +77,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0005-longest-palindromic-substring/) | Medium |
 | [3620-network-recovery-pathways](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3620-network-recovery-pathways/) | Hard |
 ## Topological Sort
 | Problem Name | Difficulty |
@@ -92,6 +93,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0005-longest-palindromic-substring](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0005-longest-palindromic-substring/) | Medium |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/2423-remove-letter-to-equalize-frequency/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
@@ -117,4 +119,12 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/0004-median-of-two-sorted-arrays/) | Hard |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0005-longest-palindromic-substring/) | Medium |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0005-longest-palindromic-substring/) | Medium |
 <!---LeetCode Topics End-->
