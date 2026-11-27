@@ -95,6 +95,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0003-longest-substring-without-repeating-characters](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0005-longest-palindromic-substring](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0005-longest-palindromic-substring/) | Medium |
 | [0006-zigzag-conversion](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0006-zigzag-conversion/) | Medium |
+| [0008-string-to-integer-atoi](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0008-string-to-integer-atoi/) | Medium |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/2423-remove-letter-to-equalize-frequency/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
