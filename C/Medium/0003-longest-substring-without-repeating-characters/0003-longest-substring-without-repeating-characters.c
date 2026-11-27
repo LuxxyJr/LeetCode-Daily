@@ -1,25 +1,24 @@
-#include <string.h>
-
 int lengthOfLongestSubstring(char* s) {
-    int last[128];
-    memset(last, -1, sizeof(last));
+    int last[128] = {0};
+    int max_len = 0;
+    int start = 0;
+    const unsigned char* ptr = (const unsigned char*)s;
+    const unsigned char* cur = ptr;
 
-    int best = 0;
-    int left = 0;
-    int idx = 0;
-
-    while (s[idx] != '\0') {
-        unsigned char ch = (unsigned char)s[idx];
-        if (last[ch] >= left) {
-            left = last[ch] + 1;
+    while (*cur) {
+        unsigned char c = *cur;
+        int prev_plus_one = last[c];
+        if (prev_plus_one > start) {
+            start = prev_plus_one;
         }
-        last[ch] = idx;
-        int cur = idx - left + 1;
-        if (cur > best) {
-            best = cur;
+        int pos = (int)(cur - ptr) + 1;
+        last[c] = pos;
+        int win = pos - start;
+        if (win > max_len) {
+            max_len = win;
         }
-        idx++;
+        cur++;
     }
 
-    return best;
+    return max_len;
 }
