@@ -93,4 +93,16 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/2423-remove-letter-to-equalize-frequency/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0002-add-two-numbers/) | Medium |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0002-add-two-numbers/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0002-add-two-numbers/) | Medium |
 <!---LeetCode Topics End-->
