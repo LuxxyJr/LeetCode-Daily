@@ -42,6 +42,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0001-two-sum/) | Easy |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3620-network-recovery-pathways](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3620-network-recovery-pathways/) | Hard |
 ## Breadth-First Search
@@ -82,6 +83,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0001-two-sum/) | Easy |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/2423-remove-letter-to-equalize-frequency/) | Easy |
 ## String
 | Problem Name | Difficulty |
