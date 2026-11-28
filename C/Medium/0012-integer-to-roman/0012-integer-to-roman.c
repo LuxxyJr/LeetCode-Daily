@@ -1,24 +1,26 @@
 #include <stdlib.h>
 
 char* intToRoman(int num) {
-    static const char* const M[4] = {"", "M", "MM", "MMM"};
-    static const char* const C[10] = {"", "C", "CC", "CCC", "CD", "D", "DC", "DCC", "DCCC", "CM"};
-    static const char* const X[10] = {"", "X", "XX", "XXX", "XL", "L", "LX", "LXX", "LXXX", "XC"};
-    static const char* const I[10] = {"", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"};
+    static const char m_tab[4][4] = {"", "M", "MM", "MMM"};
+    static const char c_tab[10][5] = {"", "C", "CC", "CCC", "CD", "D", "DC", "DCC", "DCCC", "CM"};
+    static const char x_tab[10][5] = {"", "X", "XX", "XXX", "XL", "L", "LX", "LXX", "LXXX", "XC"};
+    static const char i_tab[10][5] = {"", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX"};
 
-    const char* s_m = M[num / 1000];
-    const char* s_c = C[(num % 1000) / 100];
-    const char* s_x = X[(num % 100) / 10];
-    const char* s_i = I[num % 10];
+    char* out = (char*)malloc(16);
+    char* w = out;
 
-    char* res = (char*)malloc(16);
-    char* p = res;
+    int d1000 = num / 1000;
+    num %= 1000;
+    int d100 = num / 100;
+    num %= 100;
+    int d10 = num / 10;
+    int d1 = num % 10;
 
-    while (*s_m) *p++ = *s_m++;
-    while (*s_c) *p++ = *s_c++;
-    while (*s_x) *p++ = *s_x++;
-    while (*s_i) *p++ = *s_i++;
-    *p = '\0';
+    for (const char* r = m_tab[d1000]; *r; ++r) *w++ = *r;
+    for (const char* r = c_tab[d100]; *r; ++r) *w++ = *r;
+    for (const char* r = x_tab[d10]; *r; ++r) *w++ = *r;
+    for (const char* r = i_tab[d1]; *r; ++r) *w++ = *r;
+    *w = '\0';
 
-    return res;
+    return out;
 }
