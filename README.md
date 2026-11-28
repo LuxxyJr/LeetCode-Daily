@@ -44,6 +44,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | ------- | ------- |
 | [0001-two-sum](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/0004-median-of-two-sorted-arrays/) | Hard |
+| [0011-container-with-most-water](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0011-container-with-most-water/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3620-network-recovery-pathways](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3620-network-recovery-pathways/) | Hard |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
@@ -134,6 +135,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0005-longest-palindromic-substring/) | Medium |
+| [0011-container-with-most-water](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0011-container-with-most-water/) | Medium |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -141,6 +143,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0011-container-with-most-water/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Sorting
