@@ -1,25 +1,40 @@
 #include <stdlib.h>
 
-static int cmp_i32(const void* a, const void* b) {
-    int va = *(const int*)a;
-    int vb = *(const int*)b;
-    return (va > vb) - (va < vb);
-}
+#define RANGE_MIN (-100000)
+#define RANGE_MAX 100000
+#define RANGE_SIZE 200001
 
 int** threeSum(int* nums, int numsSize, int* returnSize, int** returnColumnSizes) {
     *returnSize = 0;
     *returnColumnSizes = NULL;
     if (numsSize < 3) return NULL;
 
-    qsort(nums, (size_t)numsSize, sizeof(int), cmp_i32);
+    int* cnts = (int*)calloc(RANGE_SIZE, sizeof(int));
+    for (int i = 0; i < numsSize; i++) {
+        cnts[nums[i] - RANGE_MIN]++;
+    }
 
-    int cap = 256;
-    int cnt = 0;
-    int** res = (int**)malloc((size_t)cap * sizeof(int*));
+    int n = 0;
+    for (int v = RANGE_MIN; v <= RANGE_MAX; v++) {
+        int c = cnts[v - RANGE_MIN];
+        if (c > 0) {
+            int keep = (v == 0) ? (c < 3 ? c : 3) : (c < 2 ? c : 2);
+            while (keep--) {
+                nums[n++] = v;
+            }
+        }
+    }
+    free(cnts);
+
+    if (n < 3) return NULL;
+
+    int cap = 128;
+    int out_cnt = 0;
+    int* pool = (int*)malloc((size_t)cap * 3 * sizeof(int));
     int* cols = (int*)malloc((size_t)cap * sizeof(int));
 
-    int last = numsSize - 1;
-    for (int i = 0; i < numsSize - 2; i++) {
+    int last = n - 1;
+    for (int i = 0; i < n - 2; i++) {
         int a = nums[i];
         if (a > 0) break;
         if (i > 0 && a == nums[i - 1]) continue;
@@ -37,18 +52,17 @@ int** threeSum(int* nums, int numsSize, int* returnSize, int** returnColumnSizes
             } else if (sum > target) {
                 hi--;
             } else {
-                if (cnt == cap) {
+                if (out_cnt == cap) {
                     cap <<= 1;
-                    res = (int**)realloc(res, (size_t)cap * sizeof(int*));
+                    pool = (int*)realloc(pool, (size_t)cap * 3 * sizeof(int));
                     cols = (int*)realloc(cols, (size_t)cap * sizeof(int));
                 }
-                int* trip = (int*)malloc(3 * sizeof(int));
-                trip[0] = a;
-                trip[1] = nums[lo];
-                trip[2] = nums[hi];
-                res[cnt] = trip;
-                cols[cnt] = 3;
-                cnt++;
+                int* dst = pool + out_cnt * 3;
+                dst[0] = a;
+                dst[1] = nums[lo];
+                dst[2] = nums[hi];
+                cols[out_cnt] = 3;
+                out_cnt++;
 
                 int v_lo = nums[lo];
                 int v_hi = nums[hi];
@@ -58,7 +72,12 @@ int** threeSum(int* nums, int numsSize, int* returnSize, int** returnColumnSizes
         }
     }
 
-    *returnSize = cnt;
+    int** res = (int**)malloc((size_t)(out_cnt > 0 ? out_cnt : 1) * sizeof(int*));
+    for (int k = 0; k < out_cnt; k++) {
+        res[k] = pool + k * 3;
+    }
+
+    *returnSize = out_cnt;
     *returnColumnSizes = cols;
     return res;
 }
