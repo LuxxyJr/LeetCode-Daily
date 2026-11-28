@@ -95,6 +95,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0001-two-sum](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0012-integer-to-roman](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0012-integer-to-roman/) | Medium |
+| [0013-roman-to-integer](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0013-roman-to-integer/) | Easy |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/2423-remove-letter-to-equalize-frequency/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -105,6 +106,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0008-string-to-integer-atoi](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0008-string-to-integer-atoi/) | Medium |
 | [0010-regular-expression-matching](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/0010-regular-expression-matching/) | Hard |
 | [0012-integer-to-roman](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0012-integer-to-roman/) | Medium |
+| [0013-roman-to-integer](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0013-roman-to-integer/) | Easy |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/2423-remove-letter-to-equalize-frequency/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
@@ -121,6 +123,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0007-reverse-integer](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0009-palindrome-number/) | Easy |
 | [0012-integer-to-roman](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0012-integer-to-roman/) | Medium |
+| [0013-roman-to-integer](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0013-roman-to-integer/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
