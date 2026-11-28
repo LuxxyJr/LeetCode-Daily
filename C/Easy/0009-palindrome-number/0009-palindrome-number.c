@@ -1,15 +1,19 @@
 #include <stdbool.h>
 
 bool isPalindrome(int x) {
-    if (x < 0 || (x != 0 && x % 10 == 0)) {
-        return false;
+    if ((unsigned int)x >= 10u) {
+        if (x < 0 || x % 10 == 0) return false;
+    } else {
+        return x >= 0;
     }
 
-    int rev = 0;
-    while (x > rev) {
-        rev = rev * 10 + x % 10;
-        x /= 10;
+    unsigned int ux = (unsigned int)x;
+    unsigned int half = 0u;
+
+    while (ux > half) {
+        half = half * 10u + ux % 10u;
+        ux /= 10u;
     }
 
-    return x == rev || x == rev / 10;
+    return ux == half || ux == half / 10u;
 }
