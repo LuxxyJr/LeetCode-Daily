@@ -1,22 +1,29 @@
 #include <stdlib.h>
 
-#define RANGE_MIN (-100000)
-#define RANGE_MAX 100000
-#define RANGE_SIZE 200001
-
 int** threeSum(int* nums, int numsSize, int* returnSize, int** returnColumnSizes) {
     *returnSize = 0;
     *returnColumnSizes = NULL;
     if (numsSize < 3) return NULL;
 
-    int* cnts = (int*)calloc(RANGE_SIZE, sizeof(int));
+    int min_v = nums[0];
+    int max_v = nums[0];
+    for (int i = 1; i < numsSize; i++) {
+        int v = nums[i];
+        if (v < min_v) min_v = v;
+        if (v > max_v) max_v = v;
+    }
+
+    if (min_v > 0 || max_v < 0) return NULL;
+
+    int span = max_v - min_v + 1;
+    int* cnts = (int*)calloc((size_t)span, sizeof(int));
     for (int i = 0; i < numsSize; i++) {
-        cnts[nums[i] - RANGE_MIN]++;
+        cnts[nums[i] - min_v]++;
     }
 
     int n = 0;
-    for (int v = RANGE_MIN; v <= RANGE_MAX; v++) {
-        int c = cnts[v - RANGE_MIN];
+    for (int v = min_v; v <= max_v; v++) {
+        int c = cnts[v - min_v];
         if (c > 0) {
             int keep = (v == 0) ? (c < 3 ? c : 3) : (c < 2 ? c : 2);
             while (keep--) {
@@ -28,7 +35,7 @@ int** threeSum(int* nums, int numsSize, int* returnSize, int** returnColumnSizes
 
     if (n < 3) return NULL;
 
-    int cap = 128;
+    int cap = 2048;
     int out_cnt = 0;
     int* pool = (int*)malloc((size_t)cap * 3 * sizeof(int));
     int* cols = (int*)malloc((size_t)cap * sizeof(int));
