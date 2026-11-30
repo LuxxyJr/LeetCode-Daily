@@ -2,8 +2,8 @@
 
 typedef struct {
     int n;
-    int discount;
     int customer_count;
+    double discount_factor;
     int price_table[201];
 } Cashier;
 
@@ -14,15 +14,18 @@ Cashier* cashierCreate(int n, int discount, int* products, int productsSize, int
     }
 
     obj->n = n;
-    obj->discount = discount;
     obj->customer_count = 0;
+    obj->discount_factor = (100.0 - discount) / 100.0;
 
     for (int i = 0; i <= 200; i++) {
         obj->price_table[i] = 0;
     }
-    for (int i = 0; i < productsSize && i < pricesSize; i++) {
-        if (products[i] >= 0 && products[i] <= 200) {
-            obj->price_table[products[i]] = prices[i];
+
+    int limit = productsSize < pricesSize ? productsSize : pricesSize;
+    for (int i = 0; i < limit; i++) {
+        int pid = products[i];
+        if ((unsigned)pid <= 200u) {
+            obj->price_table[pid] = prices[i];
         }
     }
 
@@ -33,15 +36,15 @@ double cashierGetBill(Cashier* obj, int* product, int productSize, int* amount, 
     obj->customer_count++;
 
     long long subtotal = 0;
-    for (int i = 0; i < productSize && i < amountSize; i++) {
-        int pid = product[i];
-        if (pid >= 0 && pid <= 200) {
-            subtotal += (long long)amount[i] * obj->price_table[pid];
-        }
+    int limit = productSize < amountSize ? productSize : amountSize;
+    const int* table = obj->price_table;
+
+    for (int i = 0; i < limit; i++) {
+        subtotal += (long long)amount[i] * table[product[i]];
     }
 
     if (obj->customer_count % obj->n == 0) {
-        return (double)subtotal * (100 - obj->discount) / 100.0;
+        return (double)subtotal * obj->discount_factor;
     }
     return (double)subtotal;
 }
