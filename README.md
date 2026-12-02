@@ -47,6 +47,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0011-container-with-most-water](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0011-container-with-most-water/) | Medium |
 | [0014-longest-common-prefix](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0015-3sum/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1357-apply-discount-every-n-orders/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3620-network-recovery-pathways](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3620-network-recovery-pathways/) | Hard |
@@ -55,6 +56,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3286-find-a-safe-walk-through-a-grid/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
@@ -99,6 +101,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0003-longest-substring-without-repeating-characters](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0012-integer-to-roman](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0013-roman-to-integer/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1357-apply-discount-every-n-orders/) | Medium |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/2423-remove-letter-to-equalize-frequency/) | Easy |
 ## String
@@ -112,6 +115,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0012-integer-to-roman](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0014-longest-common-prefix/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/2423-remove-letter-to-equalize-frequency/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
@@ -162,6 +166,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0015-3sum/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
@@ -171,4 +176,12 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1357-apply-discount-every-n-orders/) | Medium |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 <!---LeetCode Topics End-->
