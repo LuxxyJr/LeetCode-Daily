@@ -1,12 +1,13 @@
 int firstMatchingIndex(char* s) {
-    int n = 0;
-    while (s[n]) n++;
+    const char* l = s;
+    const char* r = s;
+    while (*r) ++r;
+    --r;
 
-    int limit = (n - 1) >> 1;
-    for (int i = 0; i <= limit; i++) {
-        if (s[i] == s[n - 1 - i]) {
-            return i;
-        }
+    while (l <= r) {
+        if (*l == *r) return (int)(l - s);
+        ++l;
+        --r;
     }
     return -1;
 }
