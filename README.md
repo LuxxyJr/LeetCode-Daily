@@ -120,6 +120,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0014-longest-common-prefix](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0014-longest-common-prefix/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/2423-remove-letter-to-equalize-frequency/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -155,6 +156,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0005-longest-palindromic-substring](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0005-longest-palindromic-substring/) | Medium |
 | [0011-container-with-most-water](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0015-3sum/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
