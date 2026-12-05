@@ -120,6 +120,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0014-longest-common-prefix](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0014-longest-common-prefix/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/2423-remove-letter-to-equalize-frequency/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
@@ -194,4 +195,12 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 <!---LeetCode Topics End-->
