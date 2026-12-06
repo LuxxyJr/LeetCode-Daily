@@ -225,4 +225,8 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/2097-valid-arrangement-of-pairs/) | Hard |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1291-sequential-digits](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1291-sequential-digits/) | Medium |
 <!---LeetCode Topics End-->
