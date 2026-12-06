@@ -142,6 +142,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0002-add-two-numbers/) | Medium |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0019-remove-nth-node-from-end-of-list/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -173,6 +174,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0015-3sum](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0018-4sum/) | Medium |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
