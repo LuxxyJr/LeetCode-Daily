@@ -130,6 +130,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0013-roman-to-integer](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0014-longest-common-prefix/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0020-valid-parentheses](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0020-valid-parentheses/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/2423-remove-letter-to-equalize-frequency/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -222,6 +223,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0020-valid-parentheses/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -260,4 +262,8 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0017-letter-combinations-of-a-phone-number/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
