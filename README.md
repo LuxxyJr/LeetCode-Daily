@@ -147,6 +147,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0012-integer-to-roman](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0013-roman-to-integer/) | Easy |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/3658-gcd-of-odd-and-even-sums/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -236,6 +237,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/3658-gcd-of-odd-and-even-sums/) | Easy |
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
