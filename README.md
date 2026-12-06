@@ -52,6 +52,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [1357-apply-discount-every-n-orders](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1357-apply-discount-every-n-orders/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3286-find-a-safe-walk-through-a-grid/) | Medium |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3620-network-recovery-pathways/) | Hard |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -95,6 +96,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0005-longest-palindromic-substring/) | Medium |
 | [0010-regular-expression-matching](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/0010-regular-expression-matching/) | Hard |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3620-network-recovery-pathways/) | Hard |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Topological Sort
@@ -144,6 +146,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0009-palindrome-number](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0009-palindrome-number/) | Easy |
 | [0012-integer-to-roman](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0013-roman-to-integer/) | Easy |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -229,4 +232,16 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1291-sequential-digits](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1291-sequential-digits/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 <!---LeetCode Topics End-->
