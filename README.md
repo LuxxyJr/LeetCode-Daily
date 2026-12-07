@@ -98,6 +98,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0005-longest-palindromic-substring/) | Medium |
 | [0010-regular-expression-matching](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/0010-regular-expression-matching/) | Hard |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3620-network-recovery-pathways/) | Hard |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
@@ -132,6 +133,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0017-letter-combinations-of-a-phone-number](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0020-valid-parentheses](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0020-valid-parentheses/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/2423-remove-letter-to-equalize-frequency/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/3884-first-matching-character-from-both-ends/) | Easy |
@@ -185,6 +187,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0011-container-with-most-water/) | Medium |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Sorting
