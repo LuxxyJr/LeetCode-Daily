@@ -151,6 +151,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0019-remove-nth-node-from-end-of-list](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Easy/0021-merge-two-sorted-lists/) | Easy |
 | [0023-merge-k-sorted-lists](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Hard/0023-merge-k-sorted-lists/) | Hard |
+| [0024-swap-nodes-in-pairs](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Medium/0024-swap-nodes-in-pairs/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -167,6 +168,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0002-add-two-numbers](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0002-add-two-numbers/) | Medium |
 | [0010-regular-expression-matching](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/0010-regular-expression-matching/) | Hard |
 | [0021-merge-two-sorted-lists](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Easy/0021-merge-two-sorted-lists/) | Easy |
+| [0024-swap-nodes-in-pairs](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Medium/0024-swap-nodes-in-pairs/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
