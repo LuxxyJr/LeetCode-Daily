@@ -98,6 +98,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0005-longest-palindromic-substring/) | Medium |
 | [0010-regular-expression-matching](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/0010-regular-expression-matching/) | Hard |
+| [0022-generate-parentheses](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Medium/0022-generate-parentheses/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3620-network-recovery-pathways/) | Hard |
@@ -132,6 +133,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0014-longest-common-prefix](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0014-longest-common-prefix/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0020-valid-parentheses](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0020-valid-parentheses/) | Easy |
+| [0022-generate-parentheses](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Medium/0022-generate-parentheses/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/2423-remove-letter-to-equalize-frequency/) | Easy |
@@ -267,8 +269,10 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0022-generate-parentheses](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Medium/0022-generate-parentheses/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0020-valid-parentheses/) | Easy |
+| [0022-generate-parentheses](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Medium/0022-generate-parentheses/) | Medium |
 <!---LeetCode Topics End-->
