@@ -76,6 +76,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Hard/0023-merge-k-sorted-lists/) | Hard |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3620-network-recovery-pathways](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3620-network-recovery-pathways/) | Hard |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -149,6 +150,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0002-add-two-numbers](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0002-add-two-numbers/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Easy/0021-merge-two-sorted-lists/) | Easy |
+| [0023-merge-k-sorted-lists](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Hard/0023-merge-k-sorted-lists/) | Hard |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -173,6 +175,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/0004-median-of-two-sorted-arrays/) | Hard |
+| [0023-merge-k-sorted-lists](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Hard/0023-merge-k-sorted-lists/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -275,4 +278,12 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Medium/0022-generate-parentheses/) | Medium |
+## Merge Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Hard/0023-merge-k-sorted-lists/) | Hard |
+## Tournament Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Hard/0023-merge-k-sorted-lists/) | Hard |
 <!---LeetCode Topics End-->
