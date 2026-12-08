@@ -136,6 +136,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0017-letter-combinations-of-a-phone-number](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0020-valid-parentheses](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Medium/0022-generate-parentheses/) | Medium |
+| [0344-reverse-string](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C++/Easy/0344-reverse-string/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/2423-remove-letter-to-equalize-frequency/) | Easy |
@@ -191,6 +192,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0018-4sum](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0018-4sum/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Easy/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0344-reverse-string](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C++/Easy/0344-reverse-string/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
