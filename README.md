@@ -54,6 +54,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [1331-rank-transform-of-an-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/1331-rank-transform-of-an-array/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1357-apply-discount-every-n-orders/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/2097-valid-arrangement-of-pairs/) | Hard |
+| [2301-match-substring-after-replacement](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C++/Hard/2301-match-substring-after-replacement/) | Hard |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3620-network-recovery-pathways/) | Hard |
@@ -121,6 +122,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/1331-rank-transform-of-an-array/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1357-apply-discount-every-n-orders/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C++/Hard/2301-match-substring-after-replacement/) | Hard |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/2423-remove-letter-to-equalize-frequency/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -141,6 +143,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0345-reverse-vowels-of-a-string](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C++/Easy/0345-reverse-vowels-of-a-string/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C++/Hard/2301-match-substring-after-replacement/) | Hard |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/2423-remove-letter-to-equalize-frequency/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/3884-first-matching-character-from-both-ends/) | Easy |
@@ -298,4 +301,8 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Hard/0023-merge-k-sorted-lists/) | Hard |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2301-match-substring-after-replacement](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C++/Hard/2301-match-substring-after-replacement/) | Hard |
 <!---LeetCode Topics End-->
