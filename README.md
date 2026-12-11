@@ -50,6 +50,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0016-3sum-closest](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Easy/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0088-merge-sorted-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/0088-merge-sorted-array/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/1331-rank-transform-of-an-array/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1357-apply-discount-every-n-orders/) | Medium |
@@ -197,6 +198,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0018-4sum](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0018-4sum/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Easy/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0088-merge-sorted-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C++/Easy/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C++/Easy/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C++/Easy/0345-reverse-vowels-of-a-string/) | Easy |
@@ -218,6 +220,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0015-3sum](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0018-4sum/) | Medium |
+| [0088-merge-sorted-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/0088-merge-sorted-array/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/1331-rank-transform-of-an-array/) | Easy |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3947-maximum-number-of-items-from-sale-ii/) | Medium |
