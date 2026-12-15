@@ -54,6 +54,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/1331-rank-transform-of-an-array/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1357-apply-discount-every-n-orders/) | Medium |
+| [1512-number-of-good-pairs](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/1512-number-of-good-pairs/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C++/Hard/2301-match-substring-after-replacement/) | Hard |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3286-find-a-safe-walk-through-a-grid/) | Medium |
@@ -123,6 +124,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/1331-rank-transform-of-an-array/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1357-apply-discount-every-n-orders/) | Medium |
+| [1512-number-of-good-pairs](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/1512-number-of-good-pairs/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C++/Hard/2301-match-substring-after-replacement/) | Hard |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/2423-remove-letter-to-equalize-frequency/) | Easy |
 ## String
@@ -151,6 +153,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1512-number-of-good-pairs](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/1512-number-of-good-pairs/) | Easy |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/2423-remove-letter-to-equalize-frequency/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
@@ -169,6 +172,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0009-palindrome-number](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0009-palindrome-number/) | Easy |
 | [0012-integer-to-roman](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0013-roman-to-integer/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/1512-number-of-good-pairs/) | Easy |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/3658-gcd-of-odd-and-even-sums/) | Easy |
 ## Recursion
