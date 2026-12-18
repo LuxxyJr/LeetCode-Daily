@@ -52,6 +52,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0026-remove-duplicates-from-sorted-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Easy/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0048-rotate-image](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Medium/0048-rotate-image/) | Medium |
 | [0088-merge-sorted-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/0088-merge-sorted-array/) | Easy |
+| [0347-top-k-frequent-elements](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Medium/0347-top-k-frequent-elements/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/1331-rank-transform-of-an-array/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1357-apply-discount-every-n-orders/) | Medium |
@@ -82,6 +83,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Hard/0023-merge-k-sorted-lists/) | Hard |
+| [0347-top-k-frequent-elements](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Medium/0347-top-k-frequent-elements/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3620-network-recovery-pathways](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3620-network-recovery-pathways/) | Hard |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -123,6 +125,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0012-integer-to-roman](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/0013-roman-to-integer/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0347-top-k-frequent-elements](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Medium/0347-top-k-frequent-elements/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/1331-rank-transform-of-an-array/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1357-apply-discount-every-n-orders/) | Medium |
@@ -155,6 +158,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0347-top-k-frequent-elements](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Medium/0347-top-k-frequent-elements/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/1512-number-of-good-pairs/) | Easy |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/2423-remove-letter-to-equalize-frequency/) | Easy |
 ## Linked List
@@ -195,6 +199,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/0004-median-of-two-sorted-arrays/) | Hard |
 | [0023-merge-k-sorted-lists](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Hard/0023-merge-k-sorted-lists/) | Hard |
+| [0347-top-k-frequent-elements](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Medium/0347-top-k-frequent-elements/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -228,6 +233,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0016-3sum-closest](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0018-4sum/) | Medium |
 | [0088-merge-sorted-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/0088-merge-sorted-array/) | Easy |
+| [0347-top-k-frequent-elements](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Medium/0347-top-k-frequent-elements/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/1331-rank-transform-of-an-array/) | Easy |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -315,4 +321,12 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2301-match-substring-after-replacement](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C++/Hard/2301-match-substring-after-replacement/) | Hard |
+## Bucket Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0347-top-k-frequent-elements](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Medium/0347-top-k-frequent-elements/) | Medium |
+## Quickselect
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0347-top-k-frequent-elements](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Medium/0347-top-k-frequent-elements/) | Medium |
 <!---LeetCode Topics End-->
