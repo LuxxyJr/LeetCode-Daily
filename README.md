@@ -52,6 +52,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0026-remove-duplicates-from-sorted-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Easy/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0048-rotate-image](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Medium/0048-rotate-image/) | Medium |
 | [0088-merge-sorted-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/0088-merge-sorted-array/) | Easy |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Medium/0347-top-k-frequent-elements/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/1331-rank-transform-of-an-array/) | Easy |
@@ -108,6 +109,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0005-longest-palindromic-substring](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0005-longest-palindromic-substring/) | Medium |
 | [0010-regular-expression-matching](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/0010-regular-expression-matching/) | Hard |
 | [0022-generate-parentheses](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Medium/0022-generate-parentheses/) | Medium |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3336-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3620-network-recovery-pathways](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3620-network-recovery-pathways/) | Hard |
