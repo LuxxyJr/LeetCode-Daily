@@ -54,6 +54,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0088-merge-sorted-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/0088-merge-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Medium/0347-top-k-frequent-elements/) | Medium |
+| [0455-assign-cookies](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/0455-assign-cookies/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/1331-rank-transform-of-an-array/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1357-apply-discount-every-n-orders/) | Medium |
@@ -216,6 +217,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0125-valid-palindrome](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C++/Easy/0125-valid-palindrome/) | Easy |
 | [0344-reverse-string](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C++/Easy/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C++/Easy/0345-reverse-vowels-of-a-string/) | Easy |
+| [0455-assign-cookies](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/0455-assign-cookies/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
@@ -225,6 +227,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0011-container-with-most-water/) | Medium |
+| [0455-assign-cookies](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/0455-assign-cookies/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -236,6 +239,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0018-4sum](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/0018-4sum/) | Medium |
 | [0088-merge-sorted-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/0088-merge-sorted-array/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Medium/0347-top-k-frequent-elements/) | Medium |
+| [0455-assign-cookies](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/0455-assign-cookies/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/1331-rank-transform-of-an-array/) | Easy |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -331,4 +335,8 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Medium/0347-top-k-frequent-elements/) | Medium |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0455-assign-cookies](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/0455-assign-cookies/) | Easy |
 <!---LeetCode Topics End-->
