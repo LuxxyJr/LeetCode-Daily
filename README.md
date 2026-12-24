@@ -55,6 +55,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Medium/0347-top-k-frequent-elements/) | Medium |
 | [0455-assign-cookies](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/0455-assign-cookies/) | Easy |
+| [0704-binary-search](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/0704-binary-search/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Easy/1331-rank-transform-of-an-array/) | Easy |
 | [1357-apply-discount-every-n-orders](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Medium/1357-apply-discount-every-n-orders/) | Medium |
@@ -103,6 +104,7 @@ An ongoing day-to-day log of every LeetCode problem solved, organized chronologi
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/0004-median-of-two-sorted-arrays/) | Hard |
+| [0704-binary-search](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/Python3/Easy/0704-binary-search/) | Easy |
 | [3620-network-recovery-pathways](https://github.com/LuxxyJr/LeetCode-Daily/tree/main/C/Hard/3620-network-recovery-pathways/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
